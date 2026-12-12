@@ -75,7 +75,7 @@
       <ul>
         <li>
           <a href="LINK_FIGMA_ATAU_BEHANCE"><b>WEB DESIGN</b></a>
-          Desain tampilan web pemutar musik bernuansa gelap, lengkap dengan lirik, playlist, dan kontrol putar.
+          Sekumpulan project web design ku.
         </li>
       </ul>
     </td>
