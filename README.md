@@ -112,11 +112,3 @@
 > Setiap bot yang jalan 24 jam dimulai dari satu `console.log` yang akhirnya berhasil.
 >
 > Kodenya belum selesai, cuma terus dibuat sedikit lebih rapi dari kemarin.
-
-## 🔗 Contribution
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=drmdhaan&bg_color=0d1117&color=79a8ff&line=79a8ff&point=ffffff&area=true&hide_border=true" alt="Grafik kontribusi GitHub" width="100%">
-</p>#� �d�r�m�d�h�a�a�n�
-�
-�
